@@ -84,3 +84,5 @@ html{--dim:#c3c2ce}
 .downloads a:hover{color:#c6b1ff}
 #arcade{scroll-margin-top:52px}
 @media(max-width:740px){.games{grid-template-columns:1fr;gap:40px}.identity img{width:58px;height:58px}.identity{font-size:15px}.downloads{font-size:15px}}
+
+.quill{display:grid;grid-template-columns:1.5fr 1fr;align-items:center;gap:5%;margin:38px 0 64px}.quill img{display:block;width:100%;height:auto;border-radius:14px}.quill h3{font-size:clamp(28px,3vw,44px);margin:8px 0}.quill p{font-size:18px;line-height:1.5}.quill .downloads a:first-child{color:#c7b6ff}@media(max-width:780px){.quill{grid-template-columns:1fr;gap:22px}}
